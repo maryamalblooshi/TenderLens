@@ -1,6 +1,6 @@
 # TenderLens: NLP-Based Healthcare Tender Opportunity Intelligence for MedTech Commercial Analytics
 
-Individual project for **MAI 656 Natural Language Processing**, by Maryam Alblooshi.
+Project for **MAI 656 Natural Language Processing**, by Maryam Alblooshi.
 
 TenderLens finds and categorises medical-technology (MedTech) sales opportunities in EU public tender notices published on TED (Tenders Electronic Daily). It compares a keyword alert, TF-IDF models (logistic regression, linear SVM, complement naive Bayes) and a fine-tuned multilingual transformer (XLM-RoBERTa).
 
